@@ -1,0 +1,2002 @@
+[
+    {
+        "name": "Mingles",
+        "address": "2F, 19 Dosan-daero 67-gil, Gangnam-gu, Seoul, 06016, South Korea",
+        "price": "₩₩₩₩",
+        "cuisine": "Korean",
+        "longitude": 127.04426,
+        "latitude": 37.52535,
+        "phone_number": "+8225157306",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/mingles"
+    },
+    {
+        "name": "La Yeon",
+        "address": "23F Shilla Hotel, 249 Dongho-ro, Jung-gu, Seoul, 04605, South Korea",
+        "price": "₩₩₩₩",
+        "cuisine": "Korean, Contemporary",
+        "longitude": 127.00517,
+        "latitude": 37.555813,
+        "phone_number": "+82222303367",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/la-yeon"
+    },
+    {
+        "name": "Evett",
+        "address": "10-5 Dosan-daero 45-gil, Gangnam-gu, Seoul, 06021, South Korea",
+        "price": "₩₩₩₩",
+        "cuisine": "Innovative, Korean",
+        "longitude": 127.0362,
+        "latitude": 37.52334,
+        "phone_number": "+827042311022",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/evett"
+    },
+    {
+        "name": "Kwonsooksoo",
+        "address": "4F, 37 Apgujeong-ro 80-gil, Gangnam-gu, Seoul, 06016, South Korea",
+        "price": "₩₩₩₩",
+        "cuisine": "Korean",
+        "longitude": 127.04355,
+        "latitude": 37.52437,
+        "phone_number": "+8225426268",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/kwonsooksoo"
+    },
+    {
+        "name": "Soigné",
+        "address": "#201, 2F, Sinsa square, 652 Gangnam-daero, Gangnam-gu, Seoul, 06027, South Korea",
+        "price": "₩₩₩₩",
+        "cuisine": "Contemporary",
+        "longitude": 127.01903,
+        "latitude": 37.51933,
+        "phone_number": "+82234779386",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/soigne"
+    },
+    {
+        "name": "Jungsik",
+        "address": "11 Seolleung-ro 158-gil, Gangnam-gu, Seoul, 06014, South Korea",
+        "price": "₩₩₩₩",
+        "cuisine": "Contemporary",
+        "longitude": 127.041069,
+        "latitude": 37.525584,
+        "phone_number": "+8225174654",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/jungsik511965"
+    },
+    {
+        "name": "alla prima",
+        "address": "13 Hakdong-ro 17-gil, Gangnam-gu, Seoul, 06045, South Korea",
+        "price": "₩₩₩₩",
+        "cuisine": "Innovative",
+        "longitude": 127.02602,
+        "latitude": 37.51346,
+        "phone_number": "+8225112555",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/alla-prima"
+    },
+    {
+        "name": "Mitou",
+        "address": "24 Dosan-daero 70-gil, Gangnam-gu, Seoul, 06064, South Korea",
+        "price": "₩₩₩₩",
+        "cuisine": "Japanese",
+        "longitude": 127.04502,
+        "latitude": 37.52206,
+        "phone_number": "+821072869914",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/mitou"
+    },
+    {
+        "name": "Restaurant Allen",
+        "address": "2F Center field EAST E205, 231 Teheran-ro, Gangnam-gu, Seoul, 06142, South Korea",
+        "price": "₩₩₩₩",
+        "cuisine": "Contemporary",
+        "longitude": 127.0418,
+        "latitude": 37.5036,
+        "phone_number": "+82269857214",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/restaurant-allen"
+    },
+    {
+        "name": "Yu Yuan",
+        "address": "11F Four Seasons Hotel, 97 Saemunan-ro, Jongno-gu, Seoul, 03183, South Korea",
+        "price": "₩₩₩₩",
+        "cuisine": "Chinese",
+        "longitude": 126.97545,
+        "latitude": 37.57049,
+        "phone_number": "+82263885500",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/yu-yuan"
+    },
+    {
+        "name": "Onjium",
+        "address": "4F, 49 Hyoja-ro, Jongno-gu, Seoul, 03043, South Korea",
+        "price": "₩₩₩₩",
+        "cuisine": "Korean",
+        "longitude": 126.97345,
+        "latitude": 37.58048,
+        "phone_number": "+82269520024",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/onjium"
+    },
+    {
+        "name": "Muoki",
+        "address": "2F, 12-12 Hakdong-ro 55-gil, Gangnam-gu, Seoul, 06065, South Korea",
+        "price": "₩₩₩",
+        "cuisine": "Contemporary",
+        "longitude": 127.04222,
+        "latitude": 37.51896,
+        "phone_number": "+821029484171",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/muoki"
+    },
+    {
+        "name": "Muni",
+        "address": "16 Dosan-daero 72-gil, Gangnam-gu, Seoul, 06063, South Korea",
+        "price": "₩₩₩₩",
+        "cuisine": "Japanese",
+        "longitude": 127.04545,
+        "latitude": 37.52291,
+        "phone_number": "+8225111303",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/muni"
+    },
+    {
+        "name": "Bicena",
+        "address": "81F Lotte World Tower, 300 Olympic-ro, Songpa-gu, Seoul, 05551, South Korea",
+        "price": "₩₩₩₩",
+        "cuisine": "Korean",
+        "longitude": 127.10253,
+        "latitude": 37.5126,
+        "phone_number": "+82232131261",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/bicena"
+    },
+    {
+        "name": "Solbam",
+        "address": "2F, 231 Hakdong-ro, Gangnam-gu, Seoul, 06053, South Korea",
+        "price": "₩₩₩₩",
+        "cuisine": "Contemporary, Korean Contemporary",
+        "longitude": 127.03378,
+        "latitude": 37.516,
+        "phone_number": "+827044057788",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/solbam"
+    },
+    {
+        "name": "Sosuheon",
+        "address": "8 Mallijae-ro 21-gil, Jung-gu, Seoul, 04500, South Korea",
+        "price": "₩₩₩₩",
+        "cuisine": "Sushi",
+        "longitude": 126.9634,
+        "latitude": 37.55294,
+        "phone_number": "+821096943368",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/sosuheon"
+    },
+    {
+        "name": "Tutoiement",
+        "address": "20 Gwangnaru-ro 11-gil, Seongdong-gu, Seoul, 04801, South Korea",
+        "price": "₩₩₩₩",
+        "cuisine": "French",
+        "longitude": 127.0666,
+        "latitude": 37.54969,
+        "phone_number": "+8224999056",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/tutoiement"
+    },
+    {
+        "name": "Sushi Matsumoto",
+        "address": "24 Dosan-daero 75-gil, Gangnam-gu, Seoul, 06015, South Korea",
+        "price": "₩₩₩₩",
+        "cuisine": "Sushi",
+        "longitude": 127.04573,
+        "latitude": 37.52535,
+        "phone_number": "+8225434334",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/sushi-matsumoto-1195338"
+    },
+    {
+        "name": "Soul",
+        "address": "B1F, 35 Sinheung-ro 26-gil, Yongsan-gu, Seoul, 04337, South Korea",
+        "price": "₩₩₩",
+        "cuisine": "Contemporary",
+        "longitude": 126.98443,
+        "latitude": 37.54533,
+        "phone_number": "+8223187685",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/soul-dining"
+    },
+    {
+        "name": "L'Amant Secret",
+        "address": "26F L'Escape Hotel, 67 Toegye-ro, Jung-gu, Seoul, 04529, South Korea",
+        "price": "₩₩₩₩",
+        "cuisine": "Contemporary",
+        "longitude": 126.97949,
+        "latitude": 37.55983,
+        "phone_number": "+8223174003",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/l-amant-secret"
+    },
+    {
+        "name": "Zero Complex",
+        "address": "11-8 Seobinggo-ro 59-gil, Yongsan-gu, Seoul, 04384, South Korea",
+        "price": "₩₩₩₩",
+        "cuisine": "Innovative",
+        "longitude": 126.99285,
+        "latitude": 37.52079,
+        "phone_number": "+8225320876",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/zero-complex"
+    },
+    {
+        "name": "Exquisine",
+        "address": "6 Samseong-ro 140-gil, Gangnam-gu, Seoul, 06073, South Korea",
+        "price": "₩₩₩",
+        "cuisine": "Contemporary",
+        "longitude": 127.04969,
+        "latitude": 37.5211374,
+        "phone_number": "+8225426921",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/exquisine"
+    },
+    {
+        "name": "Haobin",
+        "address": "2F, Ambassador-Pullman Hotel, 287 Dongho-ro, Jung-gu, Seoul, 04618, South Korea",
+        "price": "₩₩₩₩",
+        "cuisine": "Chinese",
+        "longitude": 127.0024232,
+        "latitude": 37.5599583,
+        "phone_number": "+82222703141",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/haobin"
+    },
+    {
+        "name": "Escondido",
+        "address": "B1F, 61-7 Hannam-daero 20-gil, Yongsan-gu, Seoul, 04419, South Korea",
+        "price": "₩₩₩",
+        "cuisine": "Mexican",
+        "longitude": 127.01046,
+        "latitude": 37.53517,
+        "phone_number": "+82220388994",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/escondido"
+    },
+    {
+        "name": "Légume",
+        "address": "2F, Sinsa Square, 652 Gangnam-daero, Gangnam-gu, Seoul, 06027, South Korea",
+        "price": "₩₩",
+        "cuisine": "Vegan, Vegetarian",
+        "longitude": 127.01932,
+        "latitude": 37.51938,
+        "phone_number": "+8250713651567",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/legume"
+    },
+    {
+        "name": "VINHO",
+        "address": "#162 Wellstone Bldg, 38 Hakdong-ro 43-gil, Gangnam-gu, Seoul, 06059, South Korea",
+        "price": "₩₩₩",
+        "cuisine": "Contemporary",
+        "longitude": 127.03814,
+        "latitude": 37.51866,
+        "phone_number": "+821096772302",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/vinho"
+    },
+    {
+        "name": "y'east",
+        "address": "3F, 26-6 Eonju-ro 170-gil, Gangnam-gu, Seoul, 06017, South Korea",
+        "price": "₩₩₩",
+        "cuisine": "Contemporary",
+        "longitude": 127.03556,
+        "latitude": 37.5263,
+        "phone_number": "+827088550470",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/y-east"
+    },
+    {
+        "name": "KANG MINCHUL Restaurant",
+        "address": "5F, 18 Dosan-daero 63-gil, Gangnam-gu, Seoul, 06064, South Korea",
+        "price": "₩₩₩₩",
+        "cuisine": "French Contemporary",
+        "longitude": 127.04365,
+        "latitude": 37.5249,
+        "phone_number": "+8225452511",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/kang-minchul-restaurant"
+    },
+    {
+        "name": "YUN",
+        "address": "805 Seolleung-ro, Gangnam-gu, Seoul, 06019, South Korea",
+        "price": "₩₩₩",
+        "cuisine": "Korean",
+        "longitude": 127.03906,
+        "latitude": 37.52416,
+        "phone_number": "+8223363323",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/yun"
+    },
+    {
+        "name": "HANE",
+        "address": "14 Eonju-ro 172-gil, Gangnam-gu, Seoul, 06017, South Korea",
+        "price": "₩₩₩₩",
+        "cuisine": "Sushi",
+        "longitude": 127.0348773,
+        "latitude": 37.5275808,
+        "phone_number": "+821097730887",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/hane"
+    },
+    {
+        "name": "7th Door",
+        "address": "4F, 41 Hakdong-ro 97-gil, Gangnam-gu, Seoul, 06072, South Korea",
+        "price": "₩₩₩₩",
+        "cuisine": "Contemporary, Korean",
+        "longitude": 127.05429,
+        "latitude": 37.52237,
+        "phone_number": "+8225423010",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/7th-door"
+    },
+    {
+        "name": "Soseoul Hannam",
+        "address": "B1F, 21-18 Hannam-daero 20-gil, Yongsan-gu, Seoul, 04419, South Korea",
+        "price": "₩₩₩₩",
+        "cuisine": "Korean",
+        "longitude": 127.00914,
+        "latitude": 37.53528,
+        "phone_number": "+8227975995",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/soseoul-hannam"
+    },
+    {
+        "name": "Goryori Ken",
+        "address": "2F, 15-3 Eonju-ro 152-gil, Gangnam-gu, Seoul, 06021, South Korea",
+        "price": "₩₩₩₩",
+        "cuisine": "Contemporary, Japanese Contemporary",
+        "longitude": 127.03478,
+        "latitude": 37.52298,
+        "phone_number": "+8225117809",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/goryori-ken"
+    },
+    {
+        "name": "L'Amitié",
+        "address": "2F, 30 Dosan-daero 67-gil, Gangnam-gu, Seoul, 06015, South Korea",
+        "price": "₩₩₩",
+        "cuisine": "French",
+        "longitude": 127.04455,
+        "latitude": 37.52591,
+        "phone_number": "+8225469621",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/l-amitie"
+    },
+    {
+        "name": "Eatanic Garden",
+        "address": "36F Josun Palace Hotel, 231 Teheran-ro, Gangnam-gu, Seoul, 06142, South Korea",
+        "price": "₩₩₩₩",
+        "cuisine": "Korean Contemporary",
+        "longitude": 127.04158,
+        "latitude": 37.50304,
+        "phone_number": "+8227277610",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/eatanic-garden"
+    },
+    {
+        "name": "Gigas",
+        "address": "3F, 30 Toegye-ro 6ga-gil, Jung-gu, Seoul, 04635, South Korea",
+        "price": "₩₩₩",
+        "cuisine": "Mediterranean Cuisine",
+        "longitude": 126.97809,
+        "latitude": 37.55696,
+        "phone_number": "+82234489929",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/gigas"
+    },
+    {
+        "name": "Seokyonanmyunbang",
+        "address": "16 Donggyo-ro 12-gil, Mapo-gu, Seoul, 04029, South Korea",
+        "price": "₩",
+        "cuisine": "Noodles",
+        "longitude": 126.91231,
+        "latitude": 37.55359,
+        "phone_number": "+821095160934",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/seokyonanmyunbang"
+    },
+    {
+        "name": "Okdol Heyonok",
+        "address": "26-1 Ogeum-ro 36-gil, Songpa-gu, Seoul, 05700, South Korea",
+        "price": "₩",
+        "cuisine": "Naengmyeon",
+        "longitude": 127.12408,
+        "latitude": 37.50153,
+        "phone_number": "+8224044824",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/okdol-heyonok"
+    },
+    {
+        "name": "Gomtang Lab",
+        "address": "10F, Hyundai Department Store, 517 Teheran-ro, Gangnam-gu, Seoul, 06164, South Korea",
+        "price": "₩",
+        "cuisine": "Gomtang",
+        "longitude": 127.05971,
+        "latitude": 37.50859,
+        "phone_number": "+8225174656",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/gomtang-lab"
+    },
+    {
+        "name": "Mipildam",
+        "address": "22 Seongji 3-gil, Mapo-gu, Seoul, 04083, South Korea",
+        "price": "₩",
+        "cuisine": "Mandu",
+        "longitude": 126.91419,
+        "latitude": 37.54658,
+        "phone_number": "+821054555041",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/mipildam"
+    },
+    {
+        "name": "Nishimuramen",
+        "address": "4F, 265 Donggyo-ro, Mapo-gu, Seoul, 03983, South Korea",
+        "price": "₩",
+        "cuisine": "Ramen",
+        "longitude": 126.92526,
+        "latitude": 37.56337,
+        "phone_number": "+821095961122",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/nishimuramen"
+    },
+    {
+        "name": "Hapjeongok",
+        "address": "2F, 21 Yanghwa-ro 1-gil, Mapo-gu, Seoul, 04026, South Korea",
+        "price": "₩",
+        "cuisine": "Gomtang",
+        "longitude": 126.91037,
+        "latitude": 37.54944,
+        "phone_number": "+8223224822",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/hapjeongok"
+    },
+    {
+        "name": "Base is nice",
+        "address": "20 Dohwa 2-gil, Mapo-gu, Seoul, 04171, South Korea",
+        "price": "₩",
+        "cuisine": "Vegetarian",
+        "longitude": 126.94908,
+        "latitude": 37.53958,
+        "phone_number": "+8250713066724",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/base-is-nice"
+    },
+    {
+        "name": "Jin Jin",
+        "address": "60 World Cup buk-ro 1-gil, Mapo-gu, Seoul, 04031, South Korea",
+        "price": "₩₩",
+        "cuisine": "Chinese",
+        "longitude": 126.91324,
+        "latitude": 37.55777,
+        "phone_number": "+827050358878",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/jin-jin"
+    },
+    {
+        "name": "Manjok Ohyang Jokbal",
+        "address": "134-7 Seosomun-ro, Jung-gu, Seoul, 04514, South Korea",
+        "price": "₩",
+        "cuisine": "Jokbal",
+        "longitude": 126.97598,
+        "latitude": 37.56324,
+        "phone_number": "+8227534755",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/manjok-ohyang-jokbal"
+    },
+    {
+        "name": "Yurimmyeon",
+        "address": "139-1 Seosomun-ro, Jung-gu, Seoul, 04515, South Korea",
+        "price": "₩",
+        "cuisine": "Memil-guksu",
+        "longitude": 126.9761,
+        "latitude": 37.56419,
+        "phone_number": "+8227550659",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/yurimmyeon"
+    },
+    {
+        "name": "Mijin",
+        "address": "#116-2 le Meilleur Jongno town, 19 Jong-ro, Jongno-gu, Seoul, 03157, South Korea",
+        "price": "₩",
+        "cuisine": "Memil-guksu",
+        "longitude": 126.97985,
+        "latitude": 37.5708,
+        "phone_number": "+8227306198",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/mijin"
+    },
+    {
+        "name": "Mapo Ok",
+        "address": "312 Tojeong-ro, Mapo-gu, Seoul, 04165, South Korea",
+        "price": "₩",
+        "cuisine": "Seolleongtang",
+        "longitude": 126.94332,
+        "latitude": 37.53983,
+        "phone_number": "+8227166661",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/mapo-ok"
+    },
+    {
+        "name": "Oreno Ramen",
+        "address": "16 Dongmak-ro 8-gil, Mapo-gu, Seoul, 04072, South Korea",
+        "price": "₩",
+        "cuisine": "Ramen",
+        "longitude": 126.91781,
+        "latitude": 37.54725,
+        "phone_number": "+8223223539",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/oreno-ramen"
+    },
+    {
+        "name": "Subaru",
+        "address": "7 Bangbae-jungangno 21-gil, Seocho-gu, Seoul, 06560, South Korea",
+        "price": "₩",
+        "cuisine": "Soba",
+        "longitude": 126.98611,
+        "latitude": 37.49234,
+        "phone_number": "+8225964882",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/subaru"
+    },
+    {
+        "name": "Hwanggeum Kongbat",
+        "address": "9 Mapo-daero 16-gil, Mapo-gu, Seoul, 04205, South Korea",
+        "price": "₩",
+        "cuisine": "Dubu",
+        "longitude": 126.9567,
+        "latitude": 37.5509,
+        "phone_number": "+8223132952",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/hwanggeum-kongbat"
+    },
+    {
+        "name": "Hwangsaengga Kalguksu",
+        "address": "78 Bukchon-ro 5-gil, Jongno-gu, Seoul, 03053, South Korea",
+        "price": "₩",
+        "cuisine": "Kalguksu",
+        "longitude": 126.98065,
+        "latitude": 37.58003,
+        "phone_number": "+8227396334",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/hwangsaengga-kalguksu"
+    },
+    {
+        "name": "Myeongdong Kyoja",
+        "address": "29 Myeongdong 10-gil, Jung-gu, Seoul, 04537, South Korea",
+        "price": "₩",
+        "cuisine": "Kalguksu",
+        "longitude": 126.984552,
+        "latitude": 37.56347,
+        "phone_number": "+8227765348",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/myeongdong-kyoja"
+    },
+    {
+        "name": "Mandujip",
+        "address": "338 Apgujeong-ro, Gangnam-gu, Seoul, 06018, South Korea",
+        "price": "₩",
+        "cuisine": "Mandu",
+        "longitude": 127.03898,
+        "latitude": 37.52785,
+        "phone_number": "+8225443710",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/mandujip"
+    },
+    {
+        "name": "Daesungjip",
+        "address": "5 Sajik-ro, Jongno-gu, Seoul, 03029, South Korea",
+        "price": "₩",
+        "cuisine": "Doganitang",
+        "longitude": 126.96091,
+        "latitude": 37.57269,
+        "phone_number": "+8227354259",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/daesungjip"
+    },
+    {
+        "name": "Halmaejip",
+        "address": "1-5 Sajik-ro 12-gil, Jongno-gu, Seoul, 03169, South Korea",
+        "price": "₩",
+        "cuisine": "Korean",
+        "longitude": 126.9715631,
+        "latitude": 37.5755506,
+        "phone_number": "+8227352608",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/halmaejip"
+    },
+    {
+        "name": "Gaeseong Mandu Koong",
+        "address": "11-3 Insadong 10-gil, Jongno-gu, Seoul, 03146, South Korea",
+        "price": "₩",
+        "cuisine": "Mandu",
+        "longitude": 126.98539,
+        "latitude": 37.57423,
+        "phone_number": "+8227339240",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/gaeseong-mandu-koong"
+    },
+    {
+        "name": "Samcheongdong Sujebi",
+        "address": "101-1 Samcheong-ro, Jongno-gu, Seoul, 03049, South Korea",
+        "price": "₩",
+        "cuisine": "Sujebi",
+        "longitude": 126.89189,
+        "latitude": 37.58449,
+        "phone_number": "+8227352965",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/samcheongdong-sujebi"
+    },
+    {
+        "name": "Jungin Myeonok",
+        "address": "10 Gukhoe-daero 76-gil, Yeongdeungpo-gu, Seoul, 07238, South Korea",
+        "price": "₩",
+        "cuisine": "Naengmyeon",
+        "longitude": 126.92167,
+        "latitude": 37.5307,
+        "phone_number": "+82226832615",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/jungin-myeonok"
+    },
+    {
+        "name": "HORAPA",
+        "address": "2F, 37-1 Jahamun-ro, Jongno-gu, Seoul, 03040, South Korea",
+        "price": "₩",
+        "cuisine": "Thai",
+        "longitude": 126.9711,
+        "latitude": 37.57938,
+        "phone_number": "+8227300215",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/horapa"
+    },
+    {
+        "name": "Damtaek",
+        "address": "51 Donggyo-ro 12an-gil, Mapo-gu, Seoul, 04029, South Korea",
+        "price": "₩",
+        "cuisine": "Ramen",
+        "longitude": 126.91512,
+        "latitude": 37.55448,
+        "phone_number": "+8223324560",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/damtaek"
+    },
+    {
+        "name": "Sarukame",
+        "address": "15 Yeonnam-ro, Mapo-gu, Seoul, 03990, South Korea",
+        "price": "₩",
+        "cuisine": "Ramen",
+        "longitude": 126.92267,
+        "latitude": 37.56103,
+        "phone_number": "",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/sarukame"
+    },
+    {
+        "name": "Jeongmyeon",
+        "address": "88 Neungdong-ro 13-gil, Gwangjin-gu, Seoul, 05012, South Korea",
+        "price": "₩",
+        "cuisine": "Noodles",
+        "longitude": 127.06866,
+        "latitude": 37.54551,
+        "phone_number": "+821099743592",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/jeongmyeon"
+    },
+    {
+        "name": "Myeon Seoul",
+        "address": "805 Seolleung-ro, Gangnam-gu, Seoul, 06019, South Korea",
+        "price": "₩",
+        "cuisine": "Noodles",
+        "longitude": 127.03906,
+        "latitude": 37.52416,
+        "phone_number": "+8250714498878",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/myeon-seoul"
+    },
+    {
+        "name": "Ggupdang",
+        "address": "615 Gangnam-daero, Seocho-gu, Seoul, 06524, South Korea",
+        "price": "₩",
+        "cuisine": "Barbecue",
+        "longitude": 127.0188926,
+        "latitude": 37.5166307,
+        "phone_number": "+8225459600",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/ggupdang"
+    },
+    {
+        "name": "Gebangsikdang",
+        "address": "17 Seolleung-ro 131-gil, Gangnam-gu, Seoul, 06060, South Korea",
+        "price": "₩",
+        "cuisine": "Gejang",
+        "longitude": 127.03942,
+        "latitude": 37.51727,
+        "phone_number": "+821084791107",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/gebang-sikdang"
+    },
+    {
+        "name": "Woo Lae Oak",
+        "address": "62-29 Changgyeonggung-ro, Jung-gu, Seoul, 04546, South Korea",
+        "price": "₩",
+        "cuisine": "Naengmyeon",
+        "longitude": 126.99866,
+        "latitude": 37.56815,
+        "phone_number": "+82222650151",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/woo-lae-oak"
+    },
+    {
+        "name": "Geumdwaeji Sikdang",
+        "address": "149 Dasan-ro, Jung-gu, Seoul, 04607, South Korea",
+        "price": "₩",
+        "cuisine": "Barbecue",
+        "longitude": 127.01165,
+        "latitude": 37.55705,
+        "phone_number": "+821044848750",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/geumdwaeji-sikdang"
+    },
+    {
+        "name": "Yangyang Memil Makguksu",
+        "address": "10 Donggwang-ro 15-gil, Seocho-gu, Seoul, 06561, South Korea",
+        "price": "₩",
+        "cuisine": "Memil-guksu",
+        "longitude": 126.98826,
+        "latitude": 37.49247,
+        "phone_number": "+82234823738",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/yangyang-memil-makguksu"
+    },
+    {
+        "name": "Okdongsik",
+        "address": "44-10 Yanghwa-ro 7-gil, Mapo-gu, Seoul, 04035, South Korea",
+        "price": "₩",
+        "cuisine": "Dwaeji-gukbap",
+        "longitude": 126.91449,
+        "latitude": 37.55261,
+        "phone_number": "+821055719915",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/okdongsik"
+    },
+    {
+        "name": "Pildong Myeonok",
+        "address": "26 Seoae-ro, Jung-gu, Seoul, 04624, South Korea",
+        "price": "₩",
+        "cuisine": "Naengmyeon",
+        "longitude": 126.99689,
+        "latitude": 37.56035,
+        "phone_number": "+82222662611",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/pildong-myeonok"
+    },
+    {
+        "name": "Goobok Mandu",
+        "address": "7 Duteopbawi-ro, Yongsan-gu, Seoul, 04335, South Korea",
+        "price": "₩",
+        "cuisine": "Dim Sum",
+        "longitude": 126.97318,
+        "latitude": 37.54501,
+        "phone_number": "+8227978656",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/goobok-mandu"
+    },
+    {
+        "name": "Yukjeon Hoekwan",
+        "address": "47 Tojeong-ro 37-gil, Mapo-gu, Seoul, 04155, South Korea",
+        "price": "₩₩",
+        "cuisine": "Bulgogi",
+        "longitude": 126.947,
+        "latitude": 37.566,
+        "phone_number": "+8227030019",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/yukjeon-hoekwan"
+    },
+    {
+        "name": "Yonggeumok",
+        "address": "41-2 Jahamun-ro, Jongno-gu, Seoul, 03036, South Korea",
+        "price": "₩",
+        "cuisine": "Chueotang",
+        "longitude": 126.97088,
+        "latitude": 37.57972,
+        "phone_number": "+8227774749",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/yonggeumok"
+    },
+    {
+        "name": "Buchon Yukhoe",
+        "address": "200-12 Jong-ro, Jongno-gu, Seoul, 03195, South Korea",
+        "price": "₩",
+        "cuisine": "Yukhoe",
+        "longitude": 126.99991,
+        "latitude": 37.57034,
+        "phone_number": "+82222671831",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/buchon-yukhoe"
+    },
+    {
+        "name": "A Flower Blossom on the Rice",
+        "address": "3-6 Insadong 16-gil, Jongno-gu, Seoul, 03146, South Korea",
+        "price": "₩₩",
+        "cuisine": "Korean",
+        "longitude": 126.98404,
+        "latitude": 37.57535,
+        "phone_number": "+8227320276",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/a-flower-blossom-on-the-rice"
+    },
+    {
+        "name": "Mattdol",
+        "address": "63 Seongdeokjeong-gil, Seongdong-gu, Seoul, 04775, South Korea",
+        "price": "₩",
+        "cuisine": "Mexican",
+        "longitude": 127.05065,
+        "latitude": 37.53808,
+        "phone_number": "+821048862928",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/mattdol"
+    },
+    {
+        "name": "Youhan",
+        "address": "10-5 Daesagwan-ro 5-gil, Yongsan-gu, Seoul, 04400, South Korea",
+        "price": "₩",
+        "cuisine": "Thai",
+        "longitude": 127.00108,
+        "latitude": 37.53482,
+        "phone_number": "+827086911509",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/youhan"
+    },
+    {
+        "name": "ALT.a",
+        "address": "109 Bogwang-ro, Yongsan-gu, Seoul, 04391, South Korea",
+        "price": "₩",
+        "cuisine": "Vegan, Chinese",
+        "longitude": 126.99446,
+        "latitude": 37.53245,
+        "phone_number": "+8227908688",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/alt-a"
+    },
+    {
+        "name": "Seoryung",
+        "address": "10 Sowol-ro, Jung-gu, Seoul, 04527, South Korea",
+        "price": "₩",
+        "cuisine": "Memil-guksu",
+        "longitude": 126.97546,
+        "latitude": 37.55857,
+        "phone_number": "+8223188766",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/seoryung"
+    },
+    {
+        "name": "Neungdong Minari",
+        "address": "28 Hangang-daero 40-gil, Yongsan-gu, Seoul, 04386, South Korea",
+        "price": "₩",
+        "cuisine": "Gomtang",
+        "longitude": 126.97078,
+        "latitude": 37.53008,
+        "phone_number": "+8250713881035",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/neungdong-minari"
+    },
+    {
+        "name": "Egg & Flour",
+        "address": "2F, 35 Shinheung-ro 26-gil, Yongsan-gu, Seoul, 04337, South Korea",
+        "price": "₩₩",
+        "cuisine": "Italian",
+        "longitude": 126.984447,
+        "latitude": 37.545342,
+        "phone_number": "+82237897681",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/egg-flour"
+    },
+    {
+        "name": "Hyun Udon",
+        "address": "53 Nonhyeon-ro 149-gil, Gangnam-gu, Seoul, 06039, South Korea",
+        "price": "₩",
+        "cuisine": "Udon",
+        "longitude": 127.02429,
+        "latitude": 37.51698,
+        "phone_number": "+8225153622",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/hyun-udon"
+    },
+    {
+        "name": "Tasty Cube",
+        "address": "22-8 Yeonsei-ro 5da-gil, Seodaemun-gu, Seoul, 03789, South Korea",
+        "price": "₩",
+        "cuisine": "Noodles",
+        "longitude": 126.93576,
+        "latitude": 37.55665,
+        "phone_number": "+827041793819",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/tasty-cube"
+    },
+    {
+        "name": "Niuroumianguan",
+        "address": "75-2 Cheonggyecheon-ro, Jongno-gu, Seoul, 03190, South Korea",
+        "price": "₩",
+        "cuisine": "Noodles",
+        "longitude": 126.98612,
+        "latitude": 37.56854,
+        "phone_number": "+827042135678",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/niroumianguan"
+    },
+    {
+        "name": "Gwanghwamun Gukbap",
+        "address": "53 Sejong-daero 21-gil, Jung-gu, Seoul, 04519, South Korea",
+        "price": "₩",
+        "cuisine": "Dwaeji-gukbap",
+        "longitude": 126.97541,
+        "latitude": 37.5689,
+        "phone_number": "+8227385688",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/gwanghwamun-gukbap"
+    },
+    {
+        "name": "Limbyungjoo Sandong Kalguksu",
+        "address": "65 Gangnam-daero 37-gil, Seocho-gu, Seoul, 06734, South Korea",
+        "price": "₩",
+        "cuisine": "Kalguksu",
+        "longitude": 127.02988,
+        "latitude": 37.48458,
+        "phone_number": "+82234737972",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/limbyungjoo-sandong-kalguksu"
+    },
+    {
+        "name": "Kyodaiya",
+        "address": "39 Seongji-gil, Mapo-gu, Seoul, 04083, South Korea",
+        "price": "₩",
+        "cuisine": "Udon",
+        "longitude": 126.91317,
+        "latitude": 37.54681,
+        "phone_number": "+82226542645",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/kyodaiya"
+    },
+    {
+        "name": "Jaha Son Mandu",
+        "address": "12 Baekseokdong-gil, Jongno-gu, Seoul, 03020, South Korea",
+        "price": "₩",
+        "cuisine": "Mandu",
+        "longitude": 126.96603,
+        "latitude": 37.59309,
+        "phone_number": "+8223792648",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/jaha-son-mandu"
+    },
+    {
+        "name": "Hwa Hae Dang",
+        "address": "15 Gukhoe-daero 62-gil, Yeongdeungpo-gu, Seoul, 07236, South Korea",
+        "price": "₩₩",
+        "cuisine": "Gejang",
+        "longitude": 126.91706,
+        "latitude": 37.52689,
+        "phone_number": "+8227854422",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/hwa-hae-dang"
+    },
+    {
+        "name": "ANAM",
+        "address": "10 Bukchon-ro 5-gil, Jongno-gu, Seoul, 03055, South Korea",
+        "price": "₩",
+        "cuisine": "Dwaeji-gukbap",
+        "longitude": 126.98446,
+        "latitude": 37.57939,
+        "phone_number": "+821068748818",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/anam"
+    },
+    {
+        "name": "Kyewol",
+        "address": "8 Seongdeokjeong 3-gil, Seongdong-gu, Seoul, 04774, South Korea",
+        "price": "₩",
+        "cuisine": "Gomtang",
+        "longitude": 127.04762,
+        "latitude": 37.53952,
+        "phone_number": "+827087030310",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/kyewol-gomtang"
+    },
+    {
+        "name": "Manao",
+        "address": "2F, 18 Hannam-daero 21-gil, Yongsan-gu, Seoul, 04401, South Korea",
+        "price": "₩₩",
+        "cuisine": "Thai",
+        "longitude": 127.00613,
+        "latitude": 37.53411,
+        "phone_number": "+8250713680346",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/manao"
+    },
+    {
+        "name": "Joo052",
+        "address": "26 Gosanja-ro 14-gil, Seongdong-gu, Seoul, 04750, South Korea",
+        "price": "₩₩",
+        "cuisine": "Korean",
+        "longitude": 127.03766,
+        "latitude": 37.56344,
+        "phone_number": "+82222810343",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/sool052"
+    },
+    {
+        "name": "Tim Ho Wan",
+        "address": "30 Bongeunsa-ro 86-gil, Gangnam-gu, Seoul, 06165, South Korea",
+        "price": "₩",
+        "cuisine": "Dim Sum",
+        "longitude": 127.0567982,
+        "latitude": 37.5115769,
+        "phone_number": "+82262073082",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/tim-ho-wan"
+    },
+    {
+        "name": "Trid",
+        "address": "2F, 16 Seolleung-ro 162-gil, Gangnam-gu, Seoul, 06014, South Korea",
+        "price": "₩₩₩",
+        "cuisine": "Contemporary, American Contemporary",
+        "longitude": 127.0416702,
+        "latitude": 37.5267383,
+        "phone_number": "+8225128312",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/trid"
+    },
+    {
+        "name": "Toh Lim",
+        "address": "37F Lotte Hotel, 30 Eulji-ro, Jung-gu, Seoul, 04533, South Korea",
+        "price": "₩₩₩₩",
+        "cuisine": "Chinese",
+        "longitude": 126.981,
+        "latitude": 37.56531,
+        "phone_number": "+8223177101",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/toh-lim"
+    },
+    {
+        "name": "Yakitori Mook",
+        "address": "165-1 Seongmisan-ro, Mapo-gu, Seoul, 03980, South Korea",
+        "price": "₩",
+        "cuisine": "Yakitori",
+        "longitude": 126.92449,
+        "latitude": 37.56461,
+        "phone_number": "+827088353433",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/yakitori-mook"
+    },
+    {
+        "name": "Oegojip Seolleongtang",
+        "address": "555 Samseong-ro, Gangnam-gu, Seoul, 06155, South Korea",
+        "price": "₩",
+        "cuisine": "Seolleongtang",
+        "longitude": 127.05388,
+        "latitude": 37.51097,
+        "phone_number": "+8225675225",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/oegojip-sellongtang"
+    },
+    {
+        "name": "Restaurant OY",
+        "address": "B1F, 48-12 Seolleung-ro 148-gil, Gangnam-gu, Seoul, 06064, South Korea",
+        "price": "₩₩₩₩",
+        "cuisine": "French, Contemporary",
+        "longitude": 127.04329,
+        "latitude": 37.522219,
+        "phone_number": "+8225157250",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/restaurant-oy"
+    },
+    {
+        "name": "Pierre Gagnaire",
+        "address": "35F Lotte Hotel, 30 Eulji-ro, Jung-gu, Seoul, 04533, South Korea",
+        "price": "₩₩₩₩",
+        "cuisine": "French",
+        "longitude": 126.98103,
+        "latitude": 37.56529,
+        "phone_number": "+8223177181",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/pierre-gagnaire"
+    },
+    {
+        "name": "Sooksoodoga",
+        "address": "28 Dongsomun-ro 17-gil, Seongbuk-gu, Seoul, 02830, South Korea",
+        "price": "₩₩",
+        "cuisine": "Barbecue",
+        "longitude": 127.01539,
+        "latitude": 37.5935,
+        "phone_number": "+821082312627",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/sooksoodoga"
+    },
+    {
+        "name": "Hakusi",
+        "address": "2F, 8-4 Eonju-ro 157-gil, Gangnam-gu, Seoul, 06024, South Korea",
+        "price": "₩₩₩₩",
+        "cuisine": "Japanese",
+        "longitude": 127.03227,
+        "latitude": 37.52414,
+        "phone_number": "+821073166212",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/hakusi"
+    },
+    {
+        "name": "Tenjimon",
+        "address": "4F, 41 Hakdong-ro 97-gil, Gangnam-gu, Seoul, 06072, South Korea",
+        "price": "₩₩",
+        "cuisine": "Japanese",
+        "longitude": 127.05429,
+        "latitude": 37.52237,
+        "phone_number": "+8225423010",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/tenjimon"
+    },
+    {
+        "name": "JUE",
+        "address": "124-7 Dokseodang-ro, Yongsan-gu, Seoul, 04420, South Korea",
+        "price": "₩₩₩₩",
+        "cuisine": "Chinese",
+        "longitude": 127.01277,
+        "latitude": 37.53744,
+        "phone_number": "+8227989700",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/jue"
+    },
+    {
+        "name": "Épanoui",
+        "address": "3F, 33 Seolleung-ro 146-gil, Gangnam-gu, Seoul, 06064, South Korea",
+        "price": "₩₩₩",
+        "cuisine": "French",
+        "longitude": 127.04254,
+        "latitude": 37.52187,
+        "phone_number": "+8225482020",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/epanoui"
+    },
+    {
+        "name": "Mugunghwa",
+        "address": "38F Lotte Hotel, 30 Eulji-ro, Jung-gu, Seoul, 04533, South Korea",
+        "price": "₩₩₩₩",
+        "cuisine": "Korean",
+        "longitude": 126.981,
+        "latitude": 37.56533,
+        "phone_number": "+8223177061",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/mugunghwa"
+    },
+    {
+        "name": "Bongsanok",
+        "address": "5-6 Banpo-daero 8-gil, Seocho-gu, Seoul, 06716, South Korea",
+        "price": "₩",
+        "cuisine": "Mandu",
+        "longitude": 127.01242,
+        "latitude": 37.48336,
+        "phone_number": "+8225252282",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/bongsanok"
+    },
+    {
+        "name": "Teppan",
+        "address": "B1F, Grand Hyatt Hotel, 322 Sowol-ro, Yongsan-gu, Seoul, 04347, South Korea",
+        "price": "₩₩₩",
+        "cuisine": "Teppanyaki",
+        "longitude": 126.9971,
+        "latitude": 37.53929,
+        "phone_number": "+8227998272",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/teppan"
+    },
+    {
+        "name": "Born and Bred",
+        "address": "2F, 1 Majang-ro 42-gil, Seongdong-gu, Seoul, 04757, South Korea",
+        "price": "₩₩₩",
+        "cuisine": "Barbecue",
+        "longitude": 127.04468,
+        "latitude": 37.56697,
+        "phone_number": "+82222945005",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/born-and-bred"
+    },
+    {
+        "name": "Bongmilga",
+        "address": "664 Seolleung-ro, Gangnam-gu, Seoul, 06088, South Korea",
+        "price": "₩",
+        "cuisine": "Naengmyeon",
+        "longitude": 127.0424,
+        "latitude": 37.51598,
+        "phone_number": "+8225462305",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/bongmilga"
+    },
+    {
+        "name": "Bistrot de Yountville",
+        "address": "13-7 Seolleung-ro 158-gil, Gangnam-gu, Seoul, 06014, South Korea",
+        "price": "₩₩",
+        "cuisine": "French",
+        "longitude": 127.04126,
+        "latitude": 37.52602,
+        "phone_number": "+8225411550",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/bistrot-de-yountville"
+    },
+    {
+        "name": "Boreumsae",
+        "address": "36 Teheran-ro 81-gil, Gangnam-gu, Seoul, 06167, South Korea",
+        "price": "₩₩",
+        "cuisine": "Barbecue",
+        "longitude": 127.056611,
+        "latitude": 37.509328,
+        "phone_number": "+8225699967",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/boreumsae"
+    },
+    {
+        "name": "The Green Table",
+        "address": "5F Arario Space, 83 Yulgok-ro, Jongno-gu, Seoul, 03058, South Korea",
+        "price": "₩₩₩₩",
+        "cuisine": "Contemporary",
+        "longitude": 126.98829,
+        "latitude": 37.57781,
+        "phone_number": "+8225912672",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/the-green-table"
+    },
+    {
+        "name": "The Ninth Gate",
+        "address": "1F The Westin Chosun Hotel, 106 Sogong-ro, Jung-gu, Seoul, 04533, South Korea",
+        "price": "₩₩₩",
+        "cuisine": "French",
+        "longitude": 126.97969,
+        "latitude": 37.5644,
+        "phone_number": "+8223170366",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/the-ninth-gate"
+    },
+    {
+        "name": "ON",
+        "address": "B1F, 42 Dosan-daero 92-gil, Gangnam-gu, Seoul, 06070, South Korea",
+        "price": "₩₩₩",
+        "cuisine": "French",
+        "longitude": 127.04938,
+        "latitude": 37.52192,
+        "phone_number": "+8225470467",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/on565623"
+    },
+    {
+        "name": "Tongue & Groove Joint",
+        "address": "7 Bogwang-ro 60-gil, Yongsan-gu, Seoul, 04406, South Korea",
+        "price": "₩₩",
+        "cuisine": "Barbecue",
+        "longitude": 126.99451,
+        "latitude": 37.53404,
+        "phone_number": "+8227907036",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/tongue-groove-joint"
+    },
+    {
+        "name": "STAY",
+        "address": "81F Lotteworld Tower, 300 Olympic-ro, Songpa-gu, Seoul, 05551, South Korea",
+        "price": "₩₩₩₩",
+        "cuisine": "French",
+        "longitude": 127.10258,
+        "latitude": 37.51271,
+        "phone_number": "+82232131231",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/stay"
+    },
+    {
+        "name": "Kyoyang Siksa",
+        "address": "238 Itaewon-ro, Yongsan-gu, Seoul, 04400, South Korea",
+        "price": "₩",
+        "cuisine": "Barbecue",
+        "longitude": 126.99994,
+        "latitude": 37.53592,
+        "phone_number": "+821076014041",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/gyoyang-siksa"
+    },
+    {
+        "name": "Nampo Myeonok",
+        "address": "24 Eulji-ro 3-gil, Jung-gu, Seoul, 04522, South Korea",
+        "price": "₩",
+        "cuisine": "Naengmyeon",
+        "longitude": 126.981609,
+        "latitude": 37.567269,
+        "phone_number": "+8227773131",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/nampo-myeonok"
+    },
+    {
+        "name": "July",
+        "address": "164 Donggwang-ro, Seocho-gu, Seoul, 06589, South Korea",
+        "price": "₩₩₩",
+        "cuisine": "Modern Cuisine",
+        "longitude": 127.00008,
+        "latitude": 37.49475,
+        "phone_number": "+8225349544",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/july"
+    },
+    {
+        "name": "Crystal Jade",
+        "address": "B1F, 16 Namdaemun-ro 7-gil, Jung-gu, Seoul, 04533, South Korea",
+        "price": "₩₩",
+        "cuisine": "Chinese",
+        "longitude": 126.981212,
+        "latitude": 37.564311,
+        "phone_number": "+82237898088",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/crystal-jade"
+    },
+    {
+        "name": "Comme Moa",
+        "address": "56 Sinheung-ro, Yongsan-gu, Seoul, 04339, South Korea",
+        "price": "₩₩",
+        "cuisine": "French",
+        "longitude": 126.9877,
+        "latitude": 37.54344,
+        "phone_number": "+82262175252",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/comme-moa"
+    },
+    {
+        "name": "Jinmi Sikdang",
+        "address": "186-6 Mapo-daero, Mapo-gu, Seoul, 04207, South Korea",
+        "price": "₩₩",
+        "cuisine": "Gejang",
+        "longitude": 126.95577,
+        "latitude": 37.55055,
+        "phone_number": "+82232114468",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/jinmi-sikdang"
+    },
+    {
+        "name": "Budnamujip",
+        "address": "434 Hyoryeong-ro, Seocho-gu, Seoul, 06729, South Korea",
+        "price": "₩₩",
+        "cuisine": "Barbecue",
+        "longitude": 127.03118,
+        "latitude": 37.48907,
+        "phone_number": "+82234734167",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/budnamujip"
+    },
+    {
+        "name": "Doughroom",
+        "address": "2F, 99 Donggwang-ro, Seocho-gu, Seoul, 06584, South Korea",
+        "price": "₩₩",
+        "cuisine": "Italian",
+        "longitude": 126.99333,
+        "latitude": 37.49379,
+        "phone_number": "+8225359386",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/doughroom"
+    },
+    {
+        "name": "Gom Ba Wie",
+        "address": "10 Yeongdong-daero 115-gil, Gangnam-gu, Seoul, 06087, South Korea",
+        "price": "₩₩",
+        "cuisine": "Barbecue",
+        "longitude": 127.05885,
+        "latitude": 37.51485,
+        "phone_number": "+8225110068",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/gom-ba-wie"
+    },
+    {
+        "name": "L'Impasse 81",
+        "address": "17-1 Donggyo-ro 30-gil, Mapo-gu, Seoul, 03985, South Korea",
+        "price": "₩₩",
+        "cuisine": "French",
+        "longitude": 126.92521,
+        "latitude": 37.56018,
+        "phone_number": "+827077798181",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/l-empasse-81"
+    },
+    {
+        "name": "Lee Buk Bang",
+        "address": "2F, 16 Mapo-daero 1-gil, Mapo-gu, Seoul, 04165, South Korea",
+        "price": "₩₩",
+        "cuisine": "Korean",
+        "longitude": 126.9431187,
+        "latitude": 37.5396777,
+        "phone_number": "+8227202345",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/lee-buk-bang"
+    },
+    {
+        "name": "JUEUN",
+        "address": "8F Gyeonghuidang, 36 Gyeonghuigung-gil, Jongno-gu, Seoul, 03175, South Korea",
+        "price": "₩₩₩₩",
+        "cuisine": "Korean, Classic Cuisine",
+        "longitude": 126.96991,
+        "latitude": 37.57276,
+        "phone_number": "+8225408580",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/restaurant-jueun"
+    },
+    {
+        "name": "One Degree North",
+        "address": "8 Hakdong-ro 43-gil, Gangnam-gu, Seoul, 06061, South Korea",
+        "price": "₩",
+        "cuisine": "Asian, Singaporean",
+        "longitude": 127.037424,
+        "latitude": 37.516773,
+        "phone_number": "+827043338884",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/one-degree-north"
+    },
+    {
+        "name": "Chez Nous Private Kitchen",
+        "address": "3F, 210-6 Noksapyeong-Daero, Yongsan-gu, Seoul, 04345, South Korea",
+        "price": "₩₩",
+        "cuisine": "French",
+        "longitude": 126.98734,
+        "latitude": 37.53634,
+        "phone_number": "+827086248907",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/chez-nous"
+    },
+    {
+        "name": "Kojacha",
+        "address": "17 Hakdong-ro 97-gil, Gangnam-gu, Seoul, 06072, South Korea",
+        "price": "₩₩₩₩",
+        "cuisine": "Asian",
+        "longitude": 127.05519,
+        "latitude": 37.52083,
+        "phone_number": "+821090237771",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/kojacha"
+    },
+    {
+        "name": "Kirameki",
+        "address": "18 Dosan-daero 28-gil, Gangnam-gu, Seoul, 06040, South Korea",
+        "price": "₩₩₩₩",
+        "cuisine": "Japanese",
+        "longitude": 127.02822,
+        "latitude": 37.51808,
+        "phone_number": "+821038942356",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/kirameki"
+    },
+    {
+        "name": "Rialto",
+        "address": "2F, 13 Samseong-ro 149-gil, Gangnam-gu, Seoul, 06063, South Korea",
+        "price": "₩₩",
+        "cuisine": "Italian",
+        "longitude": 127.04655,
+        "latitude": 37.52318,
+        "phone_number": "+8225444761",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/rialto"
+    },
+    {
+        "name": "Mr. Ahn's Craft Makgeolli",
+        "address": "3 Hoenamu-ro, Yongsan-gu, Seoul, 04343, South Korea",
+        "price": "₩₩",
+        "cuisine": "Korean",
+        "longitude": 126.9874,
+        "latitude": 37.53858,
+        "phone_number": "+821099655112",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/mr-ahn-s-craft-makgeolli-1192580"
+    },
+    {
+        "name": "Chez Simon",
+        "address": "3F, 66 Hoenamu-ro, Yongsan-gu, Seoul, 04003, South Korea",
+        "price": "₩₩",
+        "cuisine": "French",
+        "longitude": 126.99404,
+        "latitude": 37.54015,
+        "phone_number": "+8227301045",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/chez-simon"
+    },
+    {
+        "name": "Continental",
+        "address": "23F The Shilla Hotel, 249 Dongho-ro, Jung-gu, Seoul, 04605, South Korea",
+        "price": "₩₩₩₩",
+        "cuisine": "French",
+        "longitude": 127.00517,
+        "latitude": 37.5558213,
+        "phone_number": "+82222303369",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/continental"
+    },
+    {
+        "name": "Palais de Chine",
+        "address": "6F L'Escape Hotel, 67 Toegye-ro, Jung-gu, Seoul, 04529, South Korea",
+        "price": "₩₩₩",
+        "cuisine": "Chinese",
+        "longitude": 126.97949,
+        "latitude": 37.55983,
+        "phone_number": "+8223174001",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/palais-de-chine"
+    },
+    {
+        "name": "Moulin",
+        "address": "8 Jahamun-ro 16-gil, Jongno-gu, Seoul, 03043, South Korea",
+        "price": "₩₩₩",
+        "cuisine": "French",
+        "longitude": 126.9718836,
+        "latitude": 37.5814682,
+        "phone_number": "+827044047978",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/moulin"
+    },
+    {
+        "name": "Olh Eum",
+        "address": "3F, 37 Seolleung-ro 152-gil, Gangnam-gu, Seoul, 06016, South Korea",
+        "price": "₩₩₩₩",
+        "cuisine": "Contemporary",
+        "longitude": 127.04266,
+        "latitude": 37.52451,
+        "phone_number": "+8225492016",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/olh-eum"
+    },
+    {
+        "name": "Jinmi Pyeongyang Naengmyeon",
+        "address": "305-3 Hakdong-ro, Gangnam-gu, Seoul, 06061, South Korea",
+        "price": "₩",
+        "cuisine": "Naengmyeon",
+        "longitude": 127.036202,
+        "latitude": 37.516114,
+        "phone_number": "+8225153469",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/jinmi-pyungyang-naengmyeon"
+    },
+    {
+        "name": "Minami",
+        "address": "31-2 Seocho-daero 58-gil, Seocho-gu, Seoul, 06632, South Korea",
+        "price": "₩",
+        "cuisine": "Soba",
+        "longitude": 127.0181,
+        "latitude": 37.4933,
+        "phone_number": "+8225220373",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/minami"
+    },
+    {
+        "name": "Hadongkwan",
+        "address": "12 Myeongdong 9-gil, Jung-gu, Seoul, 04538, South Korea",
+        "price": "₩",
+        "cuisine": "Gomtang",
+        "longitude": 126.98501,
+        "latitude": 37.56439,
+        "phone_number": "+8227765656",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/hadongkwan"
+    },
+    {
+        "name": "Wooga",
+        "address": "B1F, 22 Dosan-daero 49-gil, Gangnam-gu, Seoul, 06019, South Korea",
+        "price": "₩₩₩",
+        "cuisine": "Barbecue",
+        "longitude": 127.03734,
+        "latitude": 37.52432,
+        "phone_number": "+82262722223",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/wooga"
+    },
+    {
+        "name": "Pyeongyang Myeonok",
+        "address": "207 Jangchungdan-ro, Jung-gu, Seoul, 04615, South Korea",
+        "price": "₩",
+        "cuisine": "Naengmyeon",
+        "longitude": 127.00664,
+        "latitude": 37.56325,
+        "phone_number": "+82222677784",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/pyeongyang-myeonok"
+    },
+    {
+        "name": "Ryunique",
+        "address": "8-1 Dosan-daero 45-gil, Gangnam-gu, Seoul, 06021, South Korea",
+        "price": "₩₩₩₩",
+        "cuisine": "Innovative",
+        "longitude": 127.03599,
+        "latitude": 37.52291,
+        "phone_number": "+8225469279",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/ryunique"
+    },
+    {
+        "name": "Table for Four",
+        "address": "5F, 25-12 Daesagwan-ro 31-gil, Yongsan-gu, Seoul, 04401, South Korea",
+        "price": "₩₩",
+        "cuisine": "Contemporary",
+        "longitude": 127.00523,
+        "latitude": 37.53468,
+        "phone_number": "+8227973655",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/table-for-four"
+    },
+    {
+        "name": "L'Espoir du Hibou",
+        "address": "16 Dosan-daero 59-gil, Gangnam-gu, Seoul, 06016, South Korea",
+        "price": "₩₩₩",
+        "cuisine": "French",
+        "longitude": 127.04227,
+        "latitude": 37.5245,
+        "phone_number": "+8225176034",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/l-espoir-du-hibou"
+    },
+    {
+        "name": "Imun Seolnongtang",
+        "address": "38-13 Ujeongguk-ro, Jongno-gu, Seoul, 03149, South Korea",
+        "price": "₩",
+        "cuisine": "Seolleongtang",
+        "longitude": 126.98388,
+        "latitude": 37.57272,
+        "phone_number": "+8227336526",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/imun-seolnongtang"
+    },
+    {
+        "name": "Mater",
+        "address": "B1F, 16 Eonju-ro 154-gil, Gangnam-gu, Seoul, 06021, South Korea",
+        "price": "₩₩",
+        "cuisine": "Contemporary, Scandinavian",
+        "longitude": 127.03464,
+        "latitude": 37.52337,
+        "phone_number": "+8225185879",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/mater-1210122"
+    },
+    {
+        "name": "Haenam Cheonilgwan",
+        "address": "36-1 Banpo-daero 39-gil, Seocho-gu, Seoul, 06578, South Korea",
+        "price": "₩₩",
+        "cuisine": "Korean",
+        "longitude": 127.00195,
+        "latitude": 37.49862,
+        "phone_number": "+8225687775",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/haenam-cheonilgwan"
+    },
+    {
+        "name": "Aelgerizm",
+        "address": "2F, 8 Dosan-daero 49-gil, Gangnam-gu, Seoul, 06019, South Korea",
+        "price": "₩₩₩",
+        "cuisine": "Contemporary, Japanese Contemporary",
+        "longitude": 127.0374241,
+        "latitude": 37.5233164,
+        "phone_number": "+821030153869",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/aelgerizm"
+    },
+    {
+        "name": "Sobajuu",
+        "address": "B1 #22, 75 Keunumul-ro, Mapo-gu, Seoul, 04158, South Korea",
+        "price": "₩₩",
+        "cuisine": "Japanese",
+        "longitude": 126.94629,
+        "latitude": 37.54126,
+        "phone_number": "+827086760218",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/sobajuu"
+    },
+    {
+        "name": "PERIGEE",
+        "address": "6-5 Bongeunsa-ro 68-gil, Gangnam-gu, Seoul, 06153, South Korea",
+        "price": "₩₩",
+        "cuisine": "Italian Contemporary",
+        "longitude": 127.04949,
+        "latitude": 37.51126,
+        "phone_number": "+821065508912",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/perigee"
+    },
+    {
+        "name": "RMW Carne",
+        "address": "2F, 12 Daesagwan-ro 5-gil, Yongsan-gu, Seoul, 04400, South Korea",
+        "price": "₩₩",
+        "cuisine": "Steakhouse",
+        "longitude": 127.00085,
+        "latitude": 37.53483,
+        "phone_number": "+821050684133",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/rmw-carne"
+    },
+    {
+        "name": "Yakitori Kiyu",
+        "address": "31 Dohwa 4-gil, Mapo-gu, Seoul, 04169, South Korea",
+        "price": "₩₩",
+        "cuisine": "Yakitori",
+        "longitude": 126.95149,
+        "latitude": 37.54059,
+        "phone_number": "+8227021120",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/yakitori-kiyu"
+    },
+    {
+        "name": "Sanro",
+        "address": "2F, 518 Dosan-daero, Gangnam-gu, Seoul, 06070, South Korea",
+        "price": "₩₩₩₩",
+        "cuisine": "Japanese",
+        "longitude": 127.04978,
+        "latitude": 37.52417,
+        "phone_number": "+825064656292",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/sanro"
+    },
+    {
+        "name": "ELPIC",
+        "address": "25 Dosan-daero 78-gil, Gangnam-gu, Seoul, 06063, South Korea",
+        "price": "₩₩₩",
+        "cuisine": "Meats and Grills",
+        "longitude": 127.04659,
+        "latitude": 37.52237,
+        "phone_number": "+821065569757",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/elpic"
+    },
+    {
+        "name": "A L'AISE",
+        "address": "89 Dokseodang-ro, Yongsan-gu, Seoul, 04419, South Korea",
+        "price": "₩₩₩",
+        "cuisine": "Modern Cuisine",
+        "longitude": 127.01029,
+        "latitude": 37.53479,
+        "phone_number": "+827088681686",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/al-aise"
+    },
+    {
+        "name": "Gucci Osteria da Massimo Bottura",
+        "address": "5F, 462 Apgujeong-ro, Gangnam-gu, Seoul, 06015, South Korea",
+        "price": "₩₩₩",
+        "cuisine": "Italian Contemporary",
+        "longitude": 127.0413985,
+        "latitude": 37.5192193,
+        "phone_number": "+821041583906",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/gucci-osteria-da-massimo-bottura-1203402"
+    },
+    {
+        "name": "SIIO",
+        "address": "33 Dosan-daero 54-gil, Gangnam-gu, Seoul, 06056, South Korea",
+        "price": "₩₩₩",
+        "cuisine": "Contemporary, Japanese Contemporary",
+        "longitude": 127.0391949,
+        "latitude": 37.5205428,
+        "phone_number": "+82260135110",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/siio"
+    },
+    {
+        "name": "Zhonghuafuchun Salon",
+        "address": "10 Yeonnam-ro, Mapo-gu, Seoul, 03989, South Korea",
+        "price": "₩₩",
+        "cuisine": "Chinese",
+        "longitude": 126.92335,
+        "latitude": 37.56068,
+        "phone_number": "+821051242207",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/zhonghuafuchun-salon"
+    },
+    {
+        "name": "Essence",
+        "address": "12 Banpo-daero 4-gil, Seocho-gu, Seoul, 06719, South Korea",
+        "price": "₩₩",
+        "cuisine": "French",
+        "longitude": 127.01336,
+        "latitude": 37.48179,
+        "phone_number": "+821080105099",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/essence-1207862"
+    },
+    {
+        "name": "OPNNG",
+        "address": "B1, 22 Dosan-daero 34-gil, Gangnam-gu, Seoul, 06049, South Korea",
+        "price": "₩₩₩",
+        "cuisine": "Contemporary",
+        "longitude": 127.03105,
+        "latitude": 37.51844,
+        "phone_number": "+82220885844",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/opnng"
+    },
+    {
+        "name": "GAGGEN by Choi Junho",
+        "address": "2F, 19-1 Apgujeong-ro 80-gil, Gangnam-gu, Seoul, 06015, South Korea",
+        "price": "₩₩₩₩",
+        "cuisine": "Japanese",
+        "longitude": 127.04523,
+        "latitude": 37.52451,
+        "phone_number": "+8225420176",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/gaggen"
+    },
+    {
+        "name": "Borgo Hannam",
+        "address": "3F, 31 Itaewon-ro 54-gil, Yongsan-gu, Seoul, 04400, South Korea",
+        "price": "₩₩₩",
+        "cuisine": "Italian",
+        "longitude": 127.00187,
+        "latitude": 37.53687,
+        "phone_number": "+82260822727",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/borgo-hannam"
+    },
+    {
+        "name": "De Tempore",
+        "address": "37 Hannam-daero, Yongsan-gu, Seoul, 04410, South Korea",
+        "price": "₩₩",
+        "cuisine": "French",
+        "longitude": 127.0081086,
+        "latitude": 37.532213,
+        "phone_number": "+827048486359",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/de-tempore"
+    },
+    {
+        "name": "Hong Yuan",
+        "address": "1F The Westin Chosun Hotel, 106 Sogong-ro, Jung-gu, Seoul, 04533, South Korea",
+        "price": "₩₩₩₩",
+        "cuisine": "Chinese",
+        "longitude": 126.9797,
+        "latitude": 37.56441,
+        "phone_number": "+8223170494",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/hong-yuan"
+    },
+    {
+        "name": "Au Bouillon",
+        "address": "29-1 Dokseodang-ro 51-gil, Seongdong-gu, Seoul, 04718, South Korea",
+        "price": "₩₩",
+        "cuisine": "French",
+        "longitude": 127.0073647,
+        "latitude": 37.5311165,
+        "phone_number": "+82264011048",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/au-bouillon"
+    },
+    {
+        "name": "Kushi Kawa",
+        "address": "37 Nonhyeon-ro 24-gil, Gangnam-gu, Seoul, 06300, South Korea",
+        "price": "₩₩",
+        "cuisine": "Kushiage",
+        "longitude": 127.04566,
+        "latitude": 37.48268,
+        "phone_number": "+8225790538",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/kushi-kawa"
+    },
+    {
+        "name": "Osteria Orzo",
+        "address": "2F, 47 Hannam-daero 20-gil, Yongsan-gu, Seoul, 04419, South Korea",
+        "price": "₩₩",
+        "cuisine": "Italian",
+        "longitude": 127.00946,
+        "latitude": 37.53486,
+        "phone_number": "+8223220801",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/osteria-orzo"
+    },
+    {
+        "name": "Seoul Dining",
+        "address": "2F, Designhouse, 272 Dongho-ro, Jung-gu, Seoul, 04617, South Korea",
+        "price": "₩₩",
+        "cuisine": "Contemporary",
+        "longitude": 127.00359,
+        "latitude": 37.55919,
+        "phone_number": "+82263256321",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/seoul-dining"
+    },
+    {
+        "name": "Byeokje Galbi",
+        "address": "1-4 Yangjae-daero 71-gil, Songpa-gu, Seoul, 05639, South Korea",
+        "price": "₩₩₩",
+        "cuisine": "Barbecue",
+        "longitude": 127.12619,
+        "latitude": 37.51007,
+        "phone_number": "+8224155522",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/byeokje-galbi"
+    },
+    {
+        "name": "Mimi Myeonga",
+        "address": "29 Gangnam-daero 160-gil, Gangnam-gu, Seoul, 06028, South Korea",
+        "price": "₩",
+        "cuisine": "Noodles",
+        "longitude": 127.02108,
+        "latitude": 37.52003,
+        "phone_number": "+827042335466",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/mimi-myeonga"
+    },
+    {
+        "name": "Toc Toc",
+        "address": "3F, 41 Hakdong-ro 97-gil, Gangnam-gu, Seoul, 06072, South Korea",
+        "price": "₩₩",
+        "cuisine": "Contemporary",
+        "longitude": 127.05429,
+        "latitude": 37.52237,
+        "phone_number": "+8225423030",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/toc-toc"
+    },
+    {
+        "name": "Vault Steakhouse",
+        "address": "2F, 22 Apgujeong-ro 72-gil, Gangnam-gu, Seoul, 06015, South Korea",
+        "price": "₩₩₩₩",
+        "cuisine": "Steakhouse",
+        "longitude": 127.04496,
+        "latitude": 37.52496,
+        "phone_number": "+8225449235",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/vault-steakhouse"
+    },
+    {
+        "name": "Samwon Garden",
+        "address": "835 Eonju-ro, Gangnam-gu, Seoul, 06023, South Korea",
+        "price": "₩₩",
+        "cuisine": "Barbecue",
+        "longitude": 127.03297,
+        "latitude": 37.52499,
+        "phone_number": "+8225483030",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/samwon-garden"
+    },
+    {
+        "name": "Baek Nyun Ok",
+        "address": "2407 Nambusunhwan-ro, Seocho-gu, Seoul, 06719, South Korea",
+        "price": "₩",
+        "cuisine": "Dubu",
+        "longitude": 127.01374,
+        "latitude": 37.48115,
+        "phone_number": "+8225232860",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/baecnyunok"
+    },
+    {
+        "name": "Ichiryu",
+        "address": "44 Jandari-ro 3 an-gil, Mapo-gu, Seoul, 04043, South Korea",
+        "price": "₩",
+        "cuisine": "Barbecue",
+        "longitude": 126.91913,
+        "latitude": 37.55061,
+        "phone_number": "+82231441312",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/ichiryu"
+    },
+    {
+        "name": "Il Vecchio",
+        "address": "332-12 World Cup buk-ro, Mapo-gu, Seoul, 03930, South Korea",
+        "price": "₩₩",
+        "cuisine": "Italian",
+        "longitude": 126.89462,
+        "latitude": 37.5763,
+        "phone_number": "+8223020944",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/il-vecchio"
+    },
+    {
+        "name": "L'OIGNON",
+        "address": "29 Dosan-daero 17-gil, Gangnam-gu, Seoul, 06033, South Korea",
+        "price": "₩₩₩",
+        "cuisine": "French",
+        "longitude": 127.02409,
+        "latitude": 37.52062,
+        "phone_number": "+821090339187",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/l-oignon"
+    },
+    {
+        "name": "Doori",
+        "address": "27 Wonhyo-ro 63-gil, Yongsan-gu, Seoul, 04364, South Korea",
+        "price": "₩₩₩",
+        "cuisine": "Korean",
+        "longitude": 126.96352,
+        "latitude": 37.53795,
+        "phone_number": "+8250714093655",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/doori"
+    },
+    {
+        "name": "Onyva",
+        "address": "B1, 15 Dosan-daero 75-gil, Gangnam-gu, Seoul, 06015, South Korea",
+        "price": "₩₩",
+        "cuisine": "French",
+        "longitude": 127.0457,
+        "latitude": 37.52515,
+        "phone_number": "+8225163352",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/onyva"
+    },
+    {
+        "name": "Bium",
+        "address": "41 Hakdong-ro 97-gil, Gangnam-gu, Seoul, 06072, South Korea",
+        "price": "₩₩₩₩",
+        "cuisine": "Korean",
+        "longitude": 127.05439,
+        "latitude": 37.52239,
+        "phone_number": "+8225498889",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/bium"
+    },
+    {
+        "name": "GiwaKang",
+        "address": "4F, 9 Nonhyeon-ro 152-gil, Gangnam-gu, Seoul, 06025, South Korea",
+        "price": "₩₩₩₩",
+        "cuisine": "Korean Contemporary",
+        "longitude": 127.02893,
+        "latitude": 37.52107,
+        "phone_number": "+8225172511",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/giwakang"
+    },
+    {
+        "name": "Sobakeeri Suzu",
+        "address": "98 Dongho-ro 12-gil, Jung-gu, Seoul, 04608, South Korea",
+        "price": "₩",
+        "cuisine": "Soba",
+        "longitude": 127.01243,
+        "latitude": 37.55949,
+        "phone_number": "+82222566986",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/sobakeeri-suzu"
+    },
+    {
+        "name": "Gosari Express",
+        "address": "12-10, Toegye-ro 85-gil, Jung-gu, Seoul, 04576, South Korea",
+        "price": "₩",
+        "cuisine": "Vegan",
+        "longitude": 127.02001,
+        "latitude": 37.56626,
+        "phone_number": "+82220393140",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/gosari-express"
+    },
+    {
+        "name": "Sonnet",
+        "address": "3F, Seolleung-ro 157-gil, Gangnam-gu, Seoul, 06018, South Korea",
+        "price": "₩₩",
+        "cuisine": "French Contemporary",
+        "longitude": 127.03704,
+        "latitude": 37.52628,
+        "phone_number": "+82269535999",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/sonnet-1241886"
+    },
+    {
+        "name": "Mukjung",
+        "address": "17 Teogye-ro 48-gil, Jung-gu, Seoul, 04619, South Korea",
+        "price": "₩₩",
+        "cuisine": "Korean",
+        "longitude": 127.00053,
+        "latitude": 37.56181,
+        "phone_number": "+821083506743",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/mukjung"
+    },
+    {
+        "name": "Chaconne",
+        "address": "1F, Building 102, Yeoksam Hills, 23 Nonhyeon-ro 97-gil, Gangnam-gu, Seoul, 06131, South Korea",
+        "price": "₩₩₩",
+        "cuisine": "French Contemporary",
+        "longitude": 127.03376,
+        "latitude": 37.50274,
+        "phone_number": "+821026936392",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/chaconne"
+    },
+    {
+        "name": "Oilje",
+        "address": "29 Hangang-daero 62da-gil, Yongsan-gu, Seoul, 04382, South Korea",
+        "price": "₩",
+        "cuisine": "Korean",
+        "longitude": 126.97473,
+        "latitude": 37.53254,
+        "phone_number": "+827088315534",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/oilje"
+    },
+    {
+        "name": "Fuje",
+        "address": "2F, 21 Nonhyeon-ro 24-gil, Gangnam-gu, Seoul, 06302, South Korea",
+        "price": "₩₩",
+        "cuisine": "Contemporary",
+        "longitude": 127.04473,
+        "latitude": 37.48207,
+        "phone_number": "+827048374997",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/fuje"
+    },
+    {
+        "name": "Collage",
+        "address": "2F Ananti at Gangnam, 11 Nonhyeon-ro 136-gil, Gangnam-gu, Seoul, 06051, South Korea",
+        "price": "₩₩₩",
+        "cuisine": "French Contemporary",
+        "longitude": 127.03099,
+        "latitude": 37.51619,
+        "phone_number": "+82221904112",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/collage"
+    },
+    {
+        "name": "Myungbodang",
+        "address": "3F, 13-12 Seolleung-ro 158-gil, Gangnam-gu, Seoul, 06014, South Korea",
+        "price": "₩₩₩₩",
+        "cuisine": "Contemporary",
+        "longitude": 127.041513,
+        "latitude": 37.52635,
+        "phone_number": "+8225115046",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/myungbodang"
+    },
+    {
+        "name": "SAN",
+        "address": "B1, 6 Eonju-ro 168-gil, Gangnam-gu, Seoul, 06020, South Korea",
+        "price": "₩₩₩₩",
+        "cuisine": "Innovative",
+        "longitude": 127.03391,
+        "latitude": 37.52631,
+        "phone_number": "+8225401729",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/san"
+    },
+    {
+        "name": "3rd Samgyetang",
+        "address": "56-3 Banpo-daero 28-gil, Seocho-gu, Seoul, 06646, South Korea",
+        "price": "₩",
+        "cuisine": "Samgyetang",
+        "longitude": 127.01155,
+        "latitude": 37.49135,
+        "phone_number": "+8250714652294",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/3rd-samgyetang"
+    },
+    {
+        "name": "Imok Smoke Dining",
+        "address": "B1F, 6 Apgujeong-ro 2-gil, Gangnam-gu, Seoul, 06027, South Korea",
+        "price": "₩₩₩",
+        "cuisine": "Barbecue",
+        "longitude": 127.019274,
+        "latitude": 37.521151,
+        "phone_number": "+8250713414729",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/imok-smoke-dining"
+    },
+    {
+        "name": "Original Numbers",
+        "address": "24 Dosan-daero 55-gil, Gangnam-gu, Seoul, 06014, South Korea",
+        "price": "₩₩",
+        "cuisine": "Contemporary, French Contemporary",
+        "longitude": 127.04071,
+        "latitude": 37.52509,
+        "phone_number": "+8225451777",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/original-numbers"
+    },
+    {
+        "name": "Andeok",
+        "address": "18 Jahamun-ro 17-gil, Jongno-gu, Seoul, 03035, South Korea",
+        "price": "₩",
+        "cuisine": "Korean",
+        "longitude": 126.96969,
+        "latitude": 37.58143,
+        "phone_number": "+8227231518",
+        "url": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/andeok"
+    }
+]
